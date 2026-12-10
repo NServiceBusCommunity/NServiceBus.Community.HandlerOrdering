@@ -18,7 +18,6 @@ This extension allows a more expressive way to [order handlers](https://docs.par
   * [Community backed](#community-backed)
     * [Sponsors](#sponsors)
     * [Patrons](#patrons)
-  * [Support via TideLift](#support-via-tidelift)
   * [Usage](#usage)
   * [Expressing dependencies](#expressing-dependencies)
     * [Resulting execution order](#resulting-execution-order)
@@ -52,11 +51,6 @@ Thanks to all the backing developers. Support this project by [becoming a patron
 <a href="#" id="endofbacking"></a>
 
 <!--- EndOpenCollectiveBackers -->
-
-
-## Support via TideLift
-
-Support is available via a [Tidelift Subscription](https://tidelift.com/subscription/pkg/nuget-nservicebus.handlerordering?utm_source=nuget-nservicebus.handlerordering&utm_medium=referral&utm_campaign=enterprise).
 
 
 ## NuGet package
@@ -201,7 +195,7 @@ public class MessageHandler2 :
 
 ## Security contact information
 
-To report a security vulnerability, use the [Tidelift security contact](https://tidelift.com/security). Tidelift will coordinate the fix and disclosure.
+To report a security vulnerability, see the [security policy](https://github.com/NServiceBusCommunity/NServiceBus.Community.HandlerOrdering/security/policy).
 
 
 ## Icon
